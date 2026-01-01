@@ -1,48 +1,47 @@
 .otp-wrapper {
   min-height: 100vh;
   width: 100vw;
-  background: linear-gradient(135deg, #dcd6f7, #f3efff);
+  background: linear-gradient(135deg, #e5def8, #f4f0ff);
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px;
 }
 
 .otp-card {
-  width: 420px;
-  max-width: 100%;
+  width: 440px;
+  max-width: 90%;
   background: #ffffff;
-  border-radius: 22px;
-  padding: 40px 35px;
+  border-radius: 28px;
+  padding: 45px 40px;
   text-align: center;
-  box-shadow: 0 25px 60px rgba(108, 77, 230, 0.25);
+  box-shadow: 0 30px 70px rgba(108, 77, 230, 0.3);
 }
 
 .otp-card h1 {
-  color: #4b2ea5;
   font-size: 22px;
+  color: #4b2ea5;
   margin-bottom: 10px;
 }
 
 .otp-card p {
   font-size: 14px;
-  color: #666;
-  margin-bottom: 30px;
-  line-height: 1.5;
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 35px;
 }
 
 .otp-inputs {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 30px;
+  margin-bottom: 35px;
 }
 
 .otp-inputs input {
-  width: 55px;
-  height: 55px;
-  border-radius: 12px;
-  border: 2px solid #d6ccff;
-  font-size: 20px;
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  border: 2px solid #cfc4ff;
+  font-size: 22px;
   text-align: center;
   outline: none;
 }
@@ -53,27 +52,29 @@
 
 .otp-card button {
   width: 100%;
-  padding: 14px;
+  padding: 15px;
+  border-radius: 35px;
   border: none;
-  border-radius: 30px;
   background: linear-gradient(135deg, #6c4de6, #8f7bff);
   color: #fff;
   font-size: 16px;
   cursor: pointer;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
-.otp-card button:hover {
-  opacity: 0.9;
-}
-
-.otp-links {
+.otp-footer {
   display: flex;
   justify-content: space-between;
   font-size: 14px;
 }
 
-.otp-links span {
+.otp-footer span {
   color: #6c4de6;
   cursor: pointer;
+}
+
+.otp-footer .resend {
+  border: 1px solid #6c4de6;
+  padding: 6px 14px;
+  border-radius: 20px;
 }
